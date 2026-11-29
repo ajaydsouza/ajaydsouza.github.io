@@ -12,7 +12,10 @@
     {
       "key": "webberzone",
       "title": "WebberZone Updates",
-      "rssFeed": "https://webberzone.com/feed/",
+      "wordpressEndpoints": [
+        "https://webberzone.com/wp-json/wp/v2/posts",
+        "https://webberzone.com/wp-json/wp/v2/announcements"
+      ],
       "site": "https://webberzone.com/",
       "count": 3
     }
