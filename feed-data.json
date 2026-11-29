@@ -1,5 +1,5 @@
 {
-  "updated": 1795758683,
+  "updated": 1795924895,
   "feeds": [
     {
       "key": "blog",
@@ -27,19 +27,19 @@
       "site": "https://webberzone.com/",
       "posts": [
         {
-          "title": "FreemKit WP-CLI commands",
-          "link": "https://webberzone.com/support/knowledgebase/freemkit-wp-cli/",
-          "date": "2026-11-27T04:18:06+00:00"
+          "title": "Introducing FreemKit: Freemius Customers, Routed into the Right Kit Sequence",
+          "link": "https://webberzone.com/announcements/introducing-freemkit/",
+          "date": "2026-11-28T13:01:59+00:00"
         },
         {
-          "title": "FreemKit Webhook Lifecycle",
-          "link": "https://webberzone.com/support/knowledgebase/freemkit-webhook-lifecycle/",
-          "date": "2026-11-27T04:18:04+00:00"
+          "title": "Why WordPress Popular Posts Plugins Use Different View Counting Methods (and Which to Choose)",
+          "link": "https://webberzone.com/popular-posts-view-counting-methods/",
+          "date": "2026-11-23T12:07:19+00:00"
         },
         {
-          "title": "FreemKit REST API",
-          "link": "https://webberzone.com/support/knowledgebase/freemkit-rest-api/",
-          "date": "2026-11-27T04:18:01+00:00"
+          "title": "Code Block Highlighting v1.4: Dark mode, diff highlighting, Kujo and more",
+          "link": "https://webberzone.com/announcements/code-block-highlighting-v1-4/",
+          "date": "2026-11-22T06:51:52+00:00"
         }
       ]
     }

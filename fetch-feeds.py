@@ -5,8 +5,10 @@ import sys
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
+from urllib.parse import urlencode
 
 CONFIG_PATH = "config.json"
 OUTPUT_PATH = "feed-data.json"
@@ -149,6 +151,23 @@ def parse_feed(xml_bytes, feed):
     return posts
 
 
+def fetch_wordpress_posts(feed):
+    count = feed.get("count", 1)
+    query = urlencode({"per_page": count, "_fields": "link,date_gmt,title"})
+    posts = []
+    for endpoint in feed["wordpressEndpoints"]:
+        for item in json.loads(fetch(f"{endpoint}?{query}")):
+            if not is_http_url(item["link"]):
+                continue
+            date = datetime.fromisoformat(item["date_gmt"]).replace(tzinfo=timezone.utc)
+            posts.append({
+                "title": html.unescape(item["title"]["rendered"]).strip() or "(untitled)",
+                "link": item["link"],
+                "date": date.isoformat(),
+            })
+    return sorted(posts, key=lambda post: post["date"], reverse=True)[:count]
+
+
 def load_json(path):
     try:
         with open(path, encoding="utf-8") as f:
@@ -169,7 +188,10 @@ def main():
     for feed in config["feeds"]:
         print(f"Fetching {feed['key']}...")
         try:
-            posts = parse_feed(fetch(feed["rssFeed"]), feed)
+            if "wordpressEndpoints" in feed:
+                posts = fetch_wordpress_posts(feed)
+            else:
+                posts = parse_feed(fetch(feed["rssFeed"]), feed)
         except Exception as e:
             posts = []
             print(f"  Failed: {e}")
