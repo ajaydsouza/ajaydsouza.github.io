@@ -1,5 +1,5 @@
 {
-  "updated": 1796238623,
+  "updated": 1796720453,
   "feeds": [
     {
       "key": "blog",
@@ -7,13 +7,13 @@
       "site": "https://ajaydsouza.com/",
       "posts": [
         {
-          "title": "A Short Walk in Paris",
-          "link": "https://ajaydsouza.com/a-short-walk-in-paris/",
-          "date": "2026-12-02T11:43:03+00:00",
-          "excerpt": "It was so hot in Paris that the air conditioning barely made a difference. Saurabh and I were in Europe for work in late June. When I wrote about my trip to Singapore and HK, Saurabh pointed out that nobody would know who he was…",
+          "title": "We all went on a Summer Holiday",
+          "link": "https://ajaydsouza.com/we-all-went-on-a-summer-holiday/",
+          "date": "2026-12-07T16:09:00+00:00",
+          "excerpt": "I haven’t watched Summer Holiday in decades, but the song still gets stuck in my head. I probably sing it more than I should. Back in August, we finally made it to the UK for three weeks. We’d planned to go in March but ended…",
           "image": {
-            "src": "https://ajaydsouza.com/wp-content/uploads/2026/12/arc-de-triomphe-blue-hour.webp",
-            "alt": "The illuminated Arc de Triomphe against a deep blue sky",
+            "src": "https://ajaydsouza.com/wp-content/uploads/2026/12/langley-castle-through-the-trees.webp",
+            "alt": "Langley Castle’s stone tower seen through trees across the lawn",
             "width": 1800,
             "height": 1013
           }
@@ -26,6 +26,11 @@
       "site": "https://webberzone.com/",
       "posts": [
         {
+          "title": "WebP or AVIF: Which Should You Generate?",
+          "link": "https://webberzone.com/webp-or-avif/",
+          "date": "2026-12-07T09:00:00+00:00"
+        },
+        {
           "title": "Why Accessibility Checkers Flag Links That Open in a New Tab (and What to Do About It)",
           "link": "https://webberzone.com/accessibility-checkers-flag-new-tab-links/",
           "date": "2026-11-30T17:46:16+00:00"
@@ -34,11 +39,6 @@
           "title": "Contextual Related Posts v4.6: Frequency-ranked keywords, archive recommendations and FluentCart",
           "link": "https://webberzone.com/announcements/contextual-related-posts-v4-6/",
           "date": "2026-11-30T15:21:36+00:00"
-        },
-        {
-          "title": "Introducing FreemKit: Freemius Customers, Routed into the Right Kit Sequence",
-          "link": "https://webberzone.com/announcements/introducing-freemkit/",
-          "date": "2026-11-28T13:01:59+00:00"
         }
       ]
     }
