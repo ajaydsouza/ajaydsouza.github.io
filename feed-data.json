@@ -1,5 +1,5 @@
 {
-  "updated": 1796720453,
+  "updated": 1796993356,
   "feeds": [
     {
       "key": "blog",
@@ -26,6 +26,11 @@
       "site": "https://webberzone.com/",
       "posts": [
         {
+          "title": "How I Host Multiple WordPress Sites on Oracle Cloud’s Always Free Tier with WordOps",
+          "link": "https://webberzone.com/host-wordpress-oracle-cloud-wordops/",
+          "date": "2026-12-10T12:42:42+00:00"
+        },
+        {
           "title": "WebP or AVIF: Which Should You Generate?",
           "link": "https://webberzone.com/webp-or-avif/",
           "date": "2026-12-07T09:00:00+00:00"
@@ -34,11 +39,6 @@
           "title": "Why Accessibility Checkers Flag Links That Open in a New Tab (and What to Do About It)",
           "link": "https://webberzone.com/accessibility-checkers-flag-new-tab-links/",
           "date": "2026-11-30T17:46:16+00:00"
-        },
-        {
-          "title": "Contextual Related Posts v4.6: Frequency-ranked keywords, archive recommendations and FluentCart",
-          "link": "https://webberzone.com/announcements/contextual-related-posts-v4-6/",
-          "date": "2026-11-30T15:21:36+00:00"
         }
       ]
     }
