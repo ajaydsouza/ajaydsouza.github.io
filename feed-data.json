@@ -1,5 +1,5 @@
 {
-  "updated": 1796993356,
+  "updated": 1797158891,
   "feeds": [
     {
       "key": "blog",
@@ -7,15 +7,16 @@
       "site": "https://ajaydsouza.com/",
       "posts": [
         {
-          "title": "We all went on a Summer Holiday",
-          "link": "https://ajaydsouza.com/we-all-went-on-a-summer-holiday/",
-          "date": "2026-12-07T16:09:00+00:00",
-          "excerpt": "I haven’t watched Summer Holiday in decades, but the song still gets stuck in my head. I probably sing it more than I should. Back in August, we finally made it to the UK for three weeks. We’d planned to go in March but ended…",
+          "title": "Reading Update – December 2026",
+          "link": "https://ajaydsouza.com/reading-update-december-2026/",
+          "date": "2026-12-12T20:22:57+00:00",
+          "excerpt": "I finished reading The Law of Innocence by Michael Connelly in late March, wrote my last reading update and started another Michael Connelly book. The Law of Innocence was my sixth book of the year. I’ve since finished another 20, including four by Michael Connelly…",
           "image": {
-            "src": "https://ajaydsouza.com/wp-content/uploads/2026/12/langley-castle-through-the-trees.webp",
-            "alt": "Langley Castle’s stone tower seen through trees across the lawn",
-            "width": 1800,
-            "height": 1013
+            "src": "https://ajaydsouza.com/wp-content/uploads/2026/12/reading-december-2026-preview.png",
+            "srcset": "https://ajaydsouza.com/wp-content/uploads/2026/12/reading-december-2026-preview.png 600w, https://ajaydsouza.com/wp-content/uploads/2026/12/reading-december-2026-preview-300x169.png 300w",
+            "alt": "December 2026 reading update – AjayDSouza.com. Books by a rain-streaked window overlooking a coastal castle",
+            "width": 600,
+            "height": 337
           }
         }
       ]
