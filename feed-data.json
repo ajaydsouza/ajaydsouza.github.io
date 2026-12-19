@@ -1,5 +1,5 @@
 {
-  "updated": 1797417324,
+  "updated": 1797649547,
   "feeds": [
     {
       "key": "blog",
@@ -7,16 +7,15 @@
       "site": "https://ajaydsouza.com/",
       "posts": [
         {
-          "title": "Reading Update – December 2026",
-          "link": "https://ajaydsouza.com/reading-update-december-2026/",
-          "date": "2026-12-12T20:22:57+00:00",
-          "excerpt": "I finished reading The Law of Innocence by Michael Connelly in late March, wrote my last reading update and started another Michael Connelly book. The Law of Innocence was my sixth book of the year. I’ve since finished another 20, including four by Michael Connelly…",
+          "title": "AI & I",
+          "link": "https://ajaydsouza.com/ai-and-i/",
+          "date": "2026-12-18T08:06:09+00:00",
+          "excerpt": "I’ve been meaning to write about how I use AI every day. It’s a topic I am very passionate about, and my wife and colleagues get an earful of what I use it for. This post started as two rambling voice memos. I gave them…",
           "image": {
-            "src": "https://ajaydsouza.com/wp-content/uploads/2026/12/reading-december-2026-preview.png",
-            "srcset": "https://ajaydsouza.com/wp-content/uploads/2026/12/reading-december-2026-preview.png 600w, https://ajaydsouza.com/wp-content/uploads/2026/12/reading-december-2026-preview-300x169.png 300w",
-            "alt": "December 2026 reading update – AjayDSouza.com. Books by a rain-streaked window overlooking a coastal castle",
-            "width": 600,
-            "height": 337
+            "src": "https://ajaydsouza.com/wp-content/uploads/2026/12/vesper-owl.jpg",
+            "alt": "Vesper, a midnight-blue owl with amber eyes and a gold star pin",
+            "width": 1500,
+            "height": 1500
           }
         }
       ]
