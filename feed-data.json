@@ -1,5 +1,5 @@
 {
-  "updated": 1797649547,
+  "updated": 1797915122,
   "feeds": [
     {
       "key": "blog",
@@ -7,15 +7,16 @@
       "site": "https://ajaydsouza.com/",
       "posts": [
         {
-          "title": "AI & I",
-          "link": "https://ajaydsouza.com/ai-and-i/",
-          "date": "2026-12-18T08:06:09+00:00",
-          "excerpt": "I’ve been meaning to write about how I use AI every day. It’s a topic I am very passionate about, and my wife and colleagues get an earful of what I use it for. This post started as two rambling voice memos. I gave them…",
+          "title": "Peacocks, Cragside and Wallington",
+          "link": "https://ajaydsouza.com/peacocks-cragside-and-wallington/",
+          "date": "2026-12-21T17:00:00+00:00",
+          "excerpt": "Ashwina has been asking me how long it takes me to write a second post. I’ve managed to squeeze in two other posts since the first one in this series, so here, finally, is the second. If you haven’t read how we made it to…",
           "image": {
-            "src": "https://ajaydsouza.com/wp-content/uploads/2026/12/vesper-owl.jpg",
-            "alt": "Vesper, a midnight-blue owl with amber eyes and a gold star pin",
-            "width": 1500,
-            "height": 1500
+            "src": "https://ajaydsouza.com/wp-content/uploads/2026/12/langley-castle.webp",
+            "srcset": "https://ajaydsouza.com/wp-content/uploads/2026/12/langley-castle-1024x576.webp 1024w, https://ajaydsouza.com/wp-content/uploads/2026/12/langley-castle-300x169.webp 300w, https://ajaydsouza.com/wp-content/uploads/2026/12/langley-castle-768x432.webp 768w, https://ajaydsouza.com/wp-content/uploads/2026/12/langley-castle-1536x864.webp 1536w, https://ajaydsouza.com/wp-content/uploads/2026/12/langley-castle.webp 1600w",
+            "alt": "Langley Castle, a medieval stone tower house in Northumberland",
+            "width": 1600,
+            "height": 900
           }
         }
       ]
