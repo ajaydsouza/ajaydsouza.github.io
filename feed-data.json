@@ -1,5 +1,5 @@
 {
-  "updated": 1797915122,
+  "updated": 1798085208,
   "feeds": [
     {
       "key": "blog",
@@ -27,6 +27,11 @@
       "site": "https://webberzone.com/",
       "posts": [
         {
+          "title": "How to Replace GitBook with a Self-Hosted WordPress Knowledge Base",
+          "link": "https://webberzone.com/replace-gitbook-with-wordpress-knowledge-base/",
+          "date": "2026-12-23T09:00:00+00:00"
+        },
+        {
           "title": "How to Add Live Search to WordPress Without a Search Service",
           "link": "https://webberzone.com/wordpress-live-search-without-a-search-service/",
           "date": "2026-12-16T09:00:00+00:00"
@@ -35,11 +40,6 @@
           "title": "Contextual Related Posts v4.7: Fallback posts, a support report and more",
           "link": "https://webberzone.com/announcements/contextual-related-posts-v4-7/",
           "date": "2026-12-13T15:41:33+00:00"
-        },
-        {
-          "title": "Better Search v4.7: Content gaps, WooCommerce product search and more",
-          "link": "https://webberzone.com/announcements/better-search-v4-7/",
-          "date": "2026-12-13T15:40:20+00:00"
         }
       ]
     }
