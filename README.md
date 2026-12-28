@@ -18,6 +18,8 @@ I'm Ajay D'Souza — a WordPress plugin developer and entrepreneur. I create plu
 
 ## Projects
 
+- [Knowledge Base Cloud](https://webberzone.net/) (coming soon)
+- [ISentThis](https://isentthis.com/) (coming soon)
 - [Sir Arthur Conan Doyle](https://sirconandoyle.com/)
 - [Techtites](https://techtites.com/) (archive)
 
