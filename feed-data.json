@@ -1,5 +1,5 @@
 {
-  "updated": 1798085208,
+  "updated": 1798521430,
   "feeds": [
     {
       "key": "blog",
@@ -27,19 +27,19 @@
       "site": "https://webberzone.com/",
       "posts": [
         {
-          "title": "How to Replace GitBook with a Self-Hosted WordPress Knowledge Base",
-          "link": "https://webberzone.com/replace-gitbook-with-wordpress-knowledge-base/",
-          "date": "2026-12-23T09:00:00+00:00"
+          "title": "WebberZone Image Optimizer v1.4.0: Remove location data from uploads, optional backups and more",
+          "link": "https://webberzone.com/announcements/image-optimizer-v1-4/",
+          "date": "2026-12-28T17:02:04+00:00"
         },
         {
-          "title": "How to Add Live Search to WordPress Without a Search Service",
-          "link": "https://webberzone.com/wordpress-live-search-without-a-search-service/",
-          "date": "2026-12-16T09:00:00+00:00"
+          "title": "Knowledge Base v3.4: Feature controls, new article lists and more",
+          "link": "https://webberzone.com/announcements/knowledge-base-v3-4/",
+          "date": "2026-12-28T08:35:24+00:00"
         },
         {
-          "title": "Contextual Related Posts v4.7: Fallback posts, a support report and more",
-          "link": "https://webberzone.com/announcements/contextual-related-posts-v4-7/",
-          "date": "2026-12-13T15:41:33+00:00"
+          "title": "How to Set Up Mailpit with Laravel Herd for WordPress",
+          "link": "https://webberzone.com/mailpit-laravel-herd-wordpress/",
+          "date": "2026-12-28T05:00:00+00:00"
         }
       ]
     }
