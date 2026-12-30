@@ -1,5 +1,5 @@
 {
-  "updated": 1798521430,
+  "updated": 1798603764,
   "feeds": [
     {
       "key": "blog",
@@ -27,6 +27,11 @@
       "site": "https://webberzone.com/",
       "posts": [
         {
+          "title": "Top 10 v4.8: Engagement-based view counting, visit sampling and more",
+          "link": "https://webberzone.com/announcements/top-10-v4-8/",
+          "date": "2026-12-29T05:50:43+00:00"
+        },
+        {
           "title": "WebberZone Image Optimizer v1.4.0: Remove location data from uploads, optional backups and more",
           "link": "https://webberzone.com/announcements/image-optimizer-v1-4/",
           "date": "2026-12-28T17:02:04+00:00"
@@ -35,11 +40,6 @@
           "title": "Knowledge Base v3.4: Feature controls, new article lists and more",
           "link": "https://webberzone.com/announcements/knowledge-base-v3-4/",
           "date": "2026-12-28T08:35:24+00:00"
-        },
-        {
-          "title": "How to Set Up Mailpit with Laravel Herd for WordPress",
-          "link": "https://webberzone.com/mailpit-laravel-herd-wordpress/",
-          "date": "2026-12-28T05:00:00+00:00"
         }
       ]
     }
