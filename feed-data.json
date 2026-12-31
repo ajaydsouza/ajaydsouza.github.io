@@ -1,5 +1,5 @@
 {
-  "updated": 1798603764,
+  "updated": 1798690807,
   "feeds": [
     {
       "key": "blog",
@@ -27,19 +27,19 @@
       "site": "https://webberzone.com/",
       "posts": [
         {
+          "title": "How I Route Free and Pro Users from Freemius to Kit",
+          "link": "https://webberzone.com/freemius-kit-onboarding/",
+          "date": "2026-12-30T09:00:00+00:00"
+        },
+        {
+          "title": "WebberZone Link Warnings v1.8: Per-Post Overrides, Affiliate Disclosure and More",
+          "link": "https://webberzone.com/announcements/link-warnings-v1-8/",
+          "date": "2026-12-30T05:56:56+00:00"
+        },
+        {
           "title": "Top 10 v4.8: Engagement-based view counting, visit sampling and more",
           "link": "https://webberzone.com/announcements/top-10-v4-8/",
           "date": "2026-12-29T05:50:43+00:00"
-        },
-        {
-          "title": "WebberZone Image Optimizer v1.4.0: Remove location data from uploads, optional backups and more",
-          "link": "https://webberzone.com/announcements/image-optimizer-v1-4/",
-          "date": "2026-12-28T17:02:04+00:00"
-        },
-        {
-          "title": "Knowledge Base v3.4: Feature controls, new article lists and more",
-          "link": "https://webberzone.com/announcements/knowledge-base-v3-4/",
-          "date": "2026-12-28T08:35:24+00:00"
         }
       ]
     }
