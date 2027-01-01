@@ -25,6 +25,15 @@ body {
     gap: 3rem;
 }
 
+.site-footer {
+    margin-top: 1rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border-color);
+    text-align: center;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
 /* ---------- Profile header ---------- */
 .profile-header {
     display: flex;
