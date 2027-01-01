@@ -1,5 +1,5 @@
 {
-  "updated": 1798690807,
+  "updated": 1798778341,
   "feeds": [
     {
       "key": "blog",
@@ -7,16 +7,16 @@
       "site": "https://ajaydsouza.com/",
       "posts": [
         {
-          "title": "Peacocks, Cragside and Wallington",
-          "link": "https://ajaydsouza.com/peacocks-cragside-and-wallington/",
-          "date": "2026-12-21T17:00:00+00:00",
-          "excerpt": "Ashwina has been asking me how long it takes me to write a second post. I’ve managed to squeeze in two other posts since the first one in this series, so here, finally, is the second. If you haven’t read how we made it to…",
+          "title": "Happy New Year 2027 and 2026 in Review",
+          "link": "https://ajaydsouza.com/happy-new-year-2027/",
+          "date": "2026-12-31T12:00:00+00:00",
+          "excerpt": "I’ve always enjoyed writing my year-in-review. There’s something about it that helps me close out the year and move on to the next. 2026 was an interesting year, and I cannot believe how quickly it’s gone by. It’s been a year full of surprises, travel…",
           "image": {
-            "src": "https://ajaydsouza.com/wp-content/uploads/2026/12/langley-castle.webp",
-            "srcset": "https://ajaydsouza.com/wp-content/uploads/2026/12/langley-castle-1024x576.webp 1024w, https://ajaydsouza.com/wp-content/uploads/2026/12/langley-castle-300x169.webp 300w, https://ajaydsouza.com/wp-content/uploads/2026/12/langley-castle-768x432.webp 768w, https://ajaydsouza.com/wp-content/uploads/2026/12/langley-castle-1536x864.webp 1536w, https://ajaydsouza.com/wp-content/uploads/2026/12/langley-castle.webp 1600w",
-            "alt": "Langley Castle, a medieval stone tower house in Northumberland",
-            "width": 1600,
-            "height": 900
+            "src": "https://ajaydsouza.com/wp-content/uploads/2026/12/ajay-2026-anonymised.webp",
+            "srcset": "https://ajaydsouza.com/wp-content/uploads/2026/12/ajay-2026-anonymised-1024x640.webp 1024w, https://ajaydsouza.com/wp-content/uploads/2026/12/ajay-2026-anonymised-300x188.webp 300w, https://ajaydsouza.com/wp-content/uploads/2026/12/ajay-2026-anonymised-768x480.webp 768w, https://ajaydsouza.com/wp-content/uploads/2026/12/ajay-2026-anonymised-1536x961.webp 1536w, https://ajaydsouza.com/wp-content/uploads/2026/12/ajay-2026-anonymised.webp 1586w",
+            "alt": "Ajay D’Souza’s 2026 year in review, illustrated with Dubai’s skyline, travel postcards, books and WebberZone.",
+            "width": 1586,
+            "height": 992
           }
         }
       ]
