@@ -1,5 +1,5 @@
 {
-  "updated": 1798778341,
+  "updated": 1798862584,
   "feeds": [
     {
       "key": "blog",
@@ -27,19 +27,19 @@
       "site": "https://webberzone.com/",
       "posts": [
         {
+          "title": "WebberZone Snippetz v2.5: Choose Which Snippets Authors and Editors Can Insert",
+          "link": "https://webberzone.com/announcements/snippetz-v2-5/",
+          "date": "2027-01-01T17:24:39+00:00"
+        },
+        {
+          "title": "Code Block Highlighting v1.5: Shareable line links, inline highlighting and more",
+          "link": "https://webberzone.com/announcements/code-block-highlighting-v1-5/",
+          "date": "2027-01-01T17:01:37+00:00"
+        },
+        {
           "title": "How I Route Free and Pro Users from Freemius to Kit",
           "link": "https://webberzone.com/freemius-kit-onboarding/",
           "date": "2026-12-30T09:00:00+00:00"
-        },
-        {
-          "title": "WebberZone Link Warnings v1.8: Per-Post Overrides, Affiliate Disclosure and More",
-          "link": "https://webberzone.com/announcements/link-warnings-v1-8/",
-          "date": "2026-12-30T05:56:56+00:00"
-        },
-        {
-          "title": "Top 10 v4.8: Engagement-based view counting, visit sampling and more",
-          "link": "https://webberzone.com/announcements/top-10-v4-8/",
-          "date": "2026-12-29T05:50:43+00:00"
         }
       ]
     }
